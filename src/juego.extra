@@ -1,0 +1,27 @@
+C 0x84E7 el paso por dos
+C 0x84E9 por seis bytes cada linea
+C 0x8531 seis bytes por linea: los de mascara y los de dibujo
+C 0x856C uno menos, al ir girada
+C 0x8746 dos bytes por linea y por columna
+C 0x8749 para llegar a la ultima linea
+C 0x8754 una linea entera
+C 0x8761 para cambiar una linea por otra
+C 0x882F no era la del reloj: vuelve sin hacer nada
+C 0x8889 quien llama cree que cambia el borde, pero no hace nada
+C 0x8C03 la linea dentro de la loseta, por dos
+C 0x8C04 por cuatro
+C 0x8C05 y se guarda
+C 0x8C09 cuatro lineas por paso
+C 0x8C0A dos bytes por linea, y uno mas si es la mitad derecha
+C 0x8C0C dentro del dibujo
+C 0x8C0D y la parte baja de la direccion
+C 0x8D2D la fila, por dos
+C 0x8D31 la columna, por dos
+C 0x8F86 dos bytes por numero
+C 0x9099 este uno es el que ESC y STOP cambian por un cero
+C 0xC5D5 si el escalon es positivo, lo suma tal cual
+C 0xC837 ya esta en el bit de esta voz
+C 0xC850 dos bytes por voz
+C 0xC86B dos bytes por voz
+C 0xC8BD dos bytes por elemento
+C 0x8C01 que cuarto de la loseta: la linea

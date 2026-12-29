@@ -1,0 +1,94 @@
+10e4 el registro 1 que se quiere
+2bf3 el mapa de la fase
+2bf5 las filas de arriba
+2bf7 las filas de abajo
+2bf9 las filas del mapa
+2bfa si la fase regala una vida
+2bfb cuantos fantasmas hay
+2bfc cuantos reponen bolas
+2bfd cuantos entierran bolas
+2bfe lo que dura el poder
+2bff la loseta del suelo
+2c00 la casa de los bichos
+2c02 el sitio de la ventana
+2c04 el color del laberinto
+2c05 las bolas que hay que comer
+2c07 la fase
+2c08 las bolas comidas
+2c0a la puerta de los fantasmas
+2c0c el parpadeo de la puerta
+2c0d si los bichos huyen
+2c0e lo que queda de poder
+2c0f los pasos de la muerte
+2c10 hacia donde va
+2c11 el dibujo de Mad Mix
+2c12 la clase de la loseta que pisa
+2c13 en que loseta estaba
+2c14 el paso de Mad Mix
+2c15 lo que dice el mando
+2c16 el sitio de Mad Mix en la ventana
+2c18 el color de antes
+2c19 si hay que ensenar la ventana
+2c1a hacia donde obliga a ir
+2c1b lo que queda de esa obligacion
+2c1c el fuego de antes
+2c1d si acaba de apretar el fuego
+2c1e si esta en una puerta
+2c1f a donde van los bichos
+2c22 la semilla del azar
+2c24 el color de Mad Mix
+2c25 el sitio de la ventana en el bufer
+2c27 las vidas
+2c29 los puntos
+2c2b la vida de regalo
+2c2c las pasadas al juego entero
+2c2d en que esta convertido
+2c2e las balas
+5556 la bola que repone
+5557 la loseta donde la repone
+5667 la bola que entierra
+5668 la loseta donde la entierra
+5773 las explosiones
+5f74 la tecla que se pide
+5f76 que tecla ha sido
+6043 la espera del menu
+60ca la fase de demostracion
+60cb por donde va el guion
+60cd lo que lleva en ese paso
+6128 el sonido pedido
+8427 si se juega con la palanca
+8430 si la escena esta lista
+8431 el sitio de la figura
+8433 el dibujo
+8435 el ancho del dibujo
+8436 el alto del dibujo
+8437 cuantas figuras hay pintadas
+8438 lo que tapan
+843a la pila, mientras se pinta con ella
+843c el sitio en el dibujo
+843e hasta que linea se ve
+843f el pico del dibujo
+86b9 la ficha de la ultima figura
+8888 el color que se ve
+8d5f el final de las losetas apuntadas
+8d61 las losetas apuntadas
+8ec4 las teclas pulsadas
+8ec6 si nadie se mueve
+9145 el paso del color
+9147 el color de la fase
+9148 el color de Mad Mix
+909a lo que se resta a las vidas
+c9bc que voz es
+c9bd el tempo
+c9be la copia de los registros del PSG
+c9c4 el periodo del ruido
+c9c5 la mezcla de los canales
+c9c6 la copia de los volumenes
+c9c9 las fichas de las voces
+ca53 las cuentas del ruido
+ca5d que envolventes se repiten
+ca5e el ruido de base
+ca5f lo que suma su envolvente
+ca60 que voz lleva el ruido
+fc60 el mapa de la fase, en la memoria
+de04 la ventana, en la memoria

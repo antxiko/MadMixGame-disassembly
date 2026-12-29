@@ -1,0 +1,29 @@
+0x1000  # call del cargador
+0x2C36  # la llama 0x9011, en juego
+0x2EB7  # salto por la tabla de 0x2E3C
+0x2EC7  # salto por la tabla de 0x2E3C
+0x2EFC  # salto por la tabla de 0x2E3C
+0x2F18  # salto por la tabla de 0x2E3C
+0x2F50  # salto por la tabla de 0x2E3C
+0x2F88  # salto por la tabla de 0x2E3C
+0x2FC0  # salto por la tabla de 0x2E3C
+0x2FF8  # salto por la tabla de 0x2E3C
+0x3067  # salto por la tabla de 0x2E3C
+0x30F3  # salto por la tabla de 0x2E3C
+0x311B  # salto por la tabla de 0x2E3C
+0x315D  # salto por la tabla de 0x2E3C
+0x318E  # salto por la tabla de 0x2E3C
+0x31B7  # salto por la tabla de 0x2E3C
+0x3252  # salto por la tabla de 0x2E3C
+0x3299  # salto por la tabla de 0x2E3C
+0x32E2  # salto por la tabla de 0x2E3C
+0x5885  # la llama 0x8FD7, en juego
+0x5904  # la llama 0x8F7C, en juego
+0x5B56  # la llama 0x8F57, en juego
+0x5B8C  # la llama 0x909F, en juego
+0x5CD1  # la llama 0x8F99, en juego
+0x5D0A  # la llama 0x8F48, en juego
+0x60DC  # call de la interrupcion
+0x6429  # la llama 0x8F50, en juego
+0x6454  # la llama 0x8FDD, en juego
+0x6484  # la llama 0x9032, en juego

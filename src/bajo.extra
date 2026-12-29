@@ -1,0 +1,34 @@
+C 0x2D04 dos bytes por rutina
+C 0x2D8F dos bytes por forma
+C 0x2D93 lo que hay que saltar en la tabla
+C 0x2D94 y la parte baja de la direccion
+C 0x2DA6 el rumbo, por dos
+C 0x2DA7 por cuatro: hay cuatro pasos por rumbo
+C 0x2EC7 quien esta en otra forma no come
+C 0x5228 dos bytes por clase de dibujo
+C 0x522C lo que hay que saltar en la tabla
+C 0x522D y la parte baja de la direccion
+C 0x5253 el rumbo, por dos
+C 0x5254 por cuatro: hay cuatro pasos por rumbo
+C 0x5304 las salidas libres, por dos
+C 0x5305 por cuatro
+C 0x5306 por ocho: ocho rumbos a elegir por cada juego de salidas
+C 0x532D el rumbo que mas le acerca, por dos
+C 0x53F4 dos columnas de cuatro puntos
+C 0x53F9 la fila, por dos
+C 0x53FA por cuatro lineas
+C 0x54F9 el rumbo, por dos
+C 0x54FA por cuatro: hay cuatro pasos por rumbo
+C 0x5612 el rumbo, por dos
+C 0x5613 por cuatro: hay cuatro pasos por rumbo
+C 0x5B35 la fila del teclado con dos teclas apretadas: los bits 2 y 4, ESC y STOP
+C 0x5B39 en la fila 7
+C 0x5B3E el uno que se resta a las vidas pasa a ser un cero
+C 0x5F77 los textos van en broma: POGRAMADO, GRAPHICOS, COMILONAS
+C 0x605B tres bytes por fase de demostracion
+C 0x605F lo que hay que saltar en la tabla
+C 0x6060 y la parte baja de la direccion
+C 0x60EB tres bytes por sonido
+C 0x60EC lo que hay que saltar en la tabla
+C 0x60ED y la parte baja de la direccion
+C 0x5937 en la primera pasada, el mapa tal cual

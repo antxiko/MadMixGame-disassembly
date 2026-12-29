@@ -1,0 +1,191 @@
+# Mad Mix Game, bajo: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0x1000 ensenia_la_portada Los puntos y los colores, con la pantalla apagada
+L 0x10BC apaga_la_pantalla Registro 1
+L 0x10C7 enciende_la_pantalla Espera a que el haz acabe la imagen
+L 0x10D8 pide_pantalla_apagada Lo pondra la interrupcion
+L 0x10DE pide_pantalla_encendida Lo pondra la interrupcion
+L 0x2C36 una_vuelta Mueve a Mad Mix, mira que pisa y lo pinta todo
+L 0x2CA0 mueve_a_mad_mix El mando, y si puede ir hacia alli
+L 0x2CF3 mira_el_paso Si no puede girar, sigue como iba
+L 0x2D0F segun_la_loseta Salta a la rutina de lo que este pisando
+L 0x2D37 ya_lo_ha_pisado Descuenta lo que dure el poder y elige el dibujo
+L 0x2D57 se_acaba_el_poder Calla la musica y vuelve a ser una bola
+L 0x2D61 mira_si_es_hipopotamo Tambien se acaba
+L 0x2D81 se_acaba_el_hipopotamo Vuelve a ser una bola
+L 0x2D8E elige_el_dibujo Segun en que este convertido, hacia donde mire y el paso
+L 0x2DBC pinta_en_el_centro El dibujo D, con el fondo ya corrido
+L 0x2DC6 pinta_la_escena Corre el laberinto, los bichos, Mad Mix y las balas
+L 0x2DFA mueve_las_balas Las tres que puede haber
+L 0x2E64 se_puede_pasar Que loseta hay en esa direccion
+L 0x2E9F cambia_la_loseta En el mapa y en la pantalla
+L 0x2EB7 en_nada Solo el tanque y la nave miran aqui
+L 0x2EC7 come_una_bola Cien puntos; ni el hipopotamo ni la excavadora comen
+L 0x2EFC desentierra_una_bola Solo la excavadora
+L 0x2F18 flecha_a_la_izquierda Come, doscientos puntos, y obliga a ir hacia alli
+L 0x2F50 flecha_a_la_derecha Come, doscientos puntos, y obliga a ir hacia alli
+L 0x2F88 flecha_hacia_abajo Come, doscientos puntos, y obliga a ir hacia alli
+L 0x2FC0 flecha_hacia_arriba Come, doscientos puntos, y obliga a ir hacia alli
+L 0x2FF8 sube_al_tanque Desde la parte de arriba de su carril
+L 0x302B va_en_el_tanque Con el fuego, dos balas, una a cada lado
+L 0x3043 dispara Si hay hueco para otra
+L 0x3067 sube_a_la_nave Baja doce pasos, hasta el carril de la nave, con el fondo parado
+L 0x30D5 va_en_la_nave Con el fuego, balas hacia arriba
+L 0x30F3 vuelve_a_ser_bola Deja lo que fuera
+L 0x311B come_un_coco Los fantasmas huyen mientras dure
+L 0x315D se_hace_hipopotamo Aplasta a los bichos, pero no come
+L 0x318E se_hace_excavadora Desentierra bolas; no se acaba sola
+L 0x31B7 sale_del_tanque_o_de_la_nave Al llegar a una loseta normal
+L 0x31EA baja_de_la_nave Vuelve seis pasos hacia arriba, a la pista
+L 0x323A suelta_la_direccion Cuando deja atras la flecha o la puerta
+L 0x3252 puerta_a_la_derecha La gira: cambia sus cuatro losetas
+L 0x3299 puerta_a_la_izquierda La gira: cambia sus cuatro losetas
+L 0x32E2 puerta_de_lado La gira: cambia sus cuatro losetas
+L 0x51FE mueve_los_fantasmas Todos los de la fase
+L 0x5278 mueve_un_bicho Persigue o huye en los cruces, y anda
+L 0x52B3 mira_si_esta_en_la_fila Para ir derecho hacia Mad Mix
+L 0x52C5 elige_el_rumbo De las cuatro salidas, las que esten libres
+L 0x5303 rumbo_al_azar Entre las salidas que haya
+L 0x5340 da_el_paso Mas despacio si hay poder
+L 0x53A2 donde_se_ve_el_bicho Su sitio en la pantalla, con acarreo si no se ve
+L 0x5414 mira_esa_salida Si por ahi no hay pared
+L 0x545F loseta_de_ese_sitio HL, la del mapa
+L 0x5478 numero_al_azar Con el registro R y la memoria
+L 0x54A9 mueve_los_que_reponen Los que dejan bolas nuevas en el suelo ya comido
+L 0x5559 loseta_donde_esta HL, la del mapa
+L 0x55C0 mueve_los_que_entierran Los que pisan las bolas y las dejan enterradas
+L 0x566A mira_las_balas Si alguna le da a este bicho
+L 0x56CA rompe_al_bicho Lo cambia por una explosion o por sus puntos, y lo devuelve a su casa
+L 0x5782 pinta_las_explosiones Las cuatro que puede haber
+L 0x57D8 mira_si_se_tocan Mad Mix y este bicho
+L 0x57FD mad_mix_muere Salvo que este cruzando una puerta, o que sea el que repone, que no mata
+L 0x5826 espera_el_sonido Hasta que lo haya cogido la interrupcion
+L 0x5833 come_al_bicho Con poder: 400 puntos el fantasma y 600 el que repone; al que entierra no le hace nada
+L 0x5856 aplasta_al_bicho El hipopotamo, a los tres: 400 puntos el fantasma y 600 los demas
+L 0x5881 sigue_vivo Pero puede darle una bala
+L 0x5885 coloca_a_los_bichos Todos en su casa
+L 0x58EC quita_las_balas Y los avisos
+L 0x58F8 quita_solo_las_balas Los tres huecos
+L 0x5904 prepara_la_fase Copia su ficha y su mapa a 0xFC60
+L 0x5949 quita_cocos En la segunda pasada, uno de cada dos; desde la tercera, todos
+L 0x5965 pon_las_filas_de_abajo Y deja a cero lo de la fase
+L 0x5AE9 ensenia_los_creditos Y si nadie toca nada, la portada
+L 0x5B35 mira_el_truco ESC y STOP a la vez, con los creditos en pantalla
+L 0x5B50 vuelve_al_menu Con el marco puesto
+L 0x5B56 menu Cinco opciones
+L 0x5B65 una_vuelta_del_menu Hasta que se cansa y ensenia los creditos
+L 0x5B8C limpia_la_ventana En la memoria
+L 0x5BCC escribe_el_menu Cinco lineas
+L 0x5C3A redefine_y_elige Pregunta las teclas y deja puesto el teclado
+L 0x5C53 demostracion Juega solo cuatro fases
+L 0x5C60 elige_la_palanca Cambia de donde se lee
+L 0x5C70 elige_el_teclado Cambia de donde se lee
+L 0x5C80 lee_las_opciones E, una por bit
+L 0x5CA0 borra_la_pantalla Los colores a negro
+L 0x5CAF pinta_una_letra Ocho lineas y su color
+L 0x5CD1 escribe Un texto: cuantas letras, su color y las letras
+L 0x5CFE espera_una_tecla Hasta que haya alguna
+L 0x5D04 espera_que_suelten Hasta que no haya ninguna
+L 0x5D0A hay_alguna_tecla A, la fila leida, y C, cual es
+L 0x5D1F redefine_las_teclas Las seis: las cinco del mando y la pausa
+L 0x5DF1 nombre_de_la_tecla Si no es una letra
+L 0x5EDA olvida_las_teclas Ninguna usada
+L 0x5EEB pide_una_tecla Que no este usada
+L 0x5EF1 busca_tecla_pulsada Recorre las nueve filas del teclado
+L 0x5F09 apunta_la_tecla Su fila y su bit
+L 0x5F77 escribe_los_creditos Ocho lineas
+L 0x6045 empieza_la_demostracion Desde la primera
+L 0x604F siguiente_fase_de_demostracion Cuatro, y al menu
+L 0x6088 vuelta_de_demostracion Lee el guion en vez del mando
+L 0x60C5 acaba_la_demostracion Al menu
+L 0x60DC sonido_de_la_interrupcion Pone el que se haya pedido y toca la musica
+L 0x6429 pinta_el_marco Los caramelos, desde su version comprimida
+L 0x6454 colorea_el_marco Un color por casilla
+L 0x647C apaga_y_colorea Sin la ultima fila
+L 0x6484 color_del_msx El del Spectrum, con la tabla
+C 0x2D04 dos bytes por rutina
+C 0x2D8F dos bytes por forma
+C 0x2D93 lo que hay que saltar en la tabla
+C 0x2D94 y la parte baja de la direccion
+C 0x2DA6 el rumbo, por dos
+C 0x2DA7 por cuatro: hay cuatro pasos por rumbo
+C 0x2EC7 quien esta en otra forma no come
+C 0x5228 dos bytes por clase de dibujo
+C 0x522C lo que hay que saltar en la tabla
+C 0x522D y la parte baja de la direccion
+C 0x5253 el rumbo, por dos
+C 0x5254 por cuatro: hay cuatro pasos por rumbo
+C 0x5304 las salidas libres, por dos
+C 0x5305 por cuatro
+C 0x5306 por ocho: ocho rumbos a elegir por cada juego de salidas
+C 0x532D el rumbo que mas le acerca, por dos
+C 0x53F4 dos columnas de cuatro puntos
+C 0x53F9 la fila, por dos
+C 0x53FA por cuatro lineas
+C 0x54F9 el rumbo, por dos
+C 0x54FA por cuatro: hay cuatro pasos por rumbo
+C 0x5612 el rumbo, por dos
+C 0x5613 por cuatro: hay cuatro pasos por rumbo
+C 0x5B35 la fila del teclado con dos teclas apretadas: los bits 2 y 4, ESC y STOP
+C 0x5B39 en la fila 7
+C 0x5B3E el uno que se resta a las vidas pasa a ser un cero
+C 0x5F77 los textos van en broma: POGRAMADO, GRAPHICOS, COMILONAS
+C 0x605B tres bytes por fase de demostracion
+C 0x605F lo que hay que saltar en la tabla
+C 0x6060 y la parte baja de la direccion
+C 0x60EB tres bytes por sonido
+C 0x60EC lo que hay que saltar en la tabla
+C 0x60ED y la parte baja de la direccion
+C 0x5937 en la primera pasada, el mapa tal cual
+D 0x10AC 0x10BC colores_del_spectrum El color del MSX para cada uno
+D 0x10E4 0x10E5 registro_1 El que pone la interrupcion
+D 0x10E5 0x10ED suelto_10E5 Los registros del VDP, que nadie manda
+D 0x10ED 0x28ED puntos_de_la_portada Los tres tercios
+D 0x28ED 0x28F0 suelto_28ED Tres bytes que nadie usa
+D 0x28F0 0x2BF0 colores_de_la_portada 768, como los del Spectrum
+D 0x2BF0 0x2BF3 suelto_2BF0 El final de una rutina que nadie llama
+D 0x2BF3 0x2C36 variables Primero la ficha de la fase, y luego las de la partida
+D 0x2C38 0x2C48 rumbo_de_cada_mando De los cuatro bits a uno de cinco rumbos
+D 0x2C48 0x2CA0 dibujos_de_mad_mix Donde estan los de cada forma, con cuatro pasos por rumbo; el bit 7, girado
+D 0x2E3C 0x2E64 que_hace_cada_loseta La rutina de cada clase
+D 0x335C 0x361C mapa_de_la_fase_1 22 filas de 32 losetas
+D 0x361C 0x37FC mapa_de_la_fase_2 15 filas de 32 losetas
+D 0x37FC 0x39FC mapa_de_la_fase_3 16 filas de 32 losetas
+D 0x39FC 0x3C3C mapa_de_la_fase_9 18 filas de 32 losetas
+D 0x3C3C 0x3E3C mapa_de_la_fase_5 16 filas de 32 losetas
+D 0x3E3C 0x407C mapa_de_la_fase_6 18 filas de 32 losetas
+D 0x407C 0x425C mapa_de_la_fase_4 15 filas de 32 losetas
+D 0x425C 0x443C mapa_de_la_fase_8 15 filas de 32 losetas
+D 0x443C 0x469C mapa_de_la_fase_7 19 filas de 32 losetas
+D 0x469C 0x48BC mapa_de_la_fase_10 17 filas de 32 losetas
+D 0x48BC 0x4AFC mapa_de_la_fase_15 18 filas de 32 losetas
+D 0x4AFC 0x4B5C borde_1 Tres filas de 32 losetas, para arriba y para abajo
+D 0x4B5C 0x4BBC borde_2 Tres filas de 32 losetas, para arriba y para abajo
+D 0x4BBC 0x4E5C mapa_de_la_fase_11 21 filas de 32 losetas
+D 0x4E5C 0x50BC mapa_de_la_fase_12 19 filas de 32 losetas
+D 0x50BC 0x511C borde_3 Tres filas de 32 losetas, para arriba y para abajo
+D 0x511C 0x5154 fichas_de_los_fantasmas Ocho, de siete bytes
+D 0x5154 0x517E dibujos_del_fantasma Cuatro pasos por rumbo, y los mismos asustado; el bit 7, girado
+D 0x517E 0x51FE que_salida_toma Por cada juego de salidas libres, ocho rumbos a elegir
+D 0x5487 0x549B dibujos_del_que_repone Cuatro pasos por rumbo
+D 0x549B 0x54A9 fichas_de_los_que_reponen Dos, de siete bytes
+D 0x5556 0x5559 lo_que_repone La bola y su loseta
+D 0x5574 0x5588 dibujos_del_que_entierra Cuatro pasos por rumbo
+D 0x5588 0x55C0 fichas_de_los_que_entierran Ocho, de siete bytes
+D 0x5667 0x566A lo_que_entierra La bola y su loseta
+D 0x56F5 0x5773 explosiones Los dibujos de cada una, uno tras otro, hasta el 255
+D 0x5773 0x5782 fichas_de_las_explosiones Cuatro, de tres bytes
+D 0x59A9 0x5AE9 fichas_de_las_fases Dieciseis, de veinte bytes; la 0 repite la 1
+D 0x5BF9 0x5C3A texto_del_menu Cuantas letras, su color y las letras
+D 0x5C93 0x5CA0 teclas_del_menu Fila y bit del 0, el 1, el 2, el 3 y el 4
+D 0x5E03 0x5E56 lo_que_se_pide PAUSA, FUEGO, ARRIBA, ABAJO, IZQUIERDA y DERECHA
+D 0x5E56 0x5EDA nombres_de_teclas Las que no tienen letra
+D 0x5F2C 0x5F74 letras_del_teclado La letra de cada tecla; el bit 7 dice que ya esta usada
+D 0x5F74 0x5F77 tecla_que_se_pide Donde se guarda y cual ha sido
+D 0x5FC2 0x6043 creditos Ocho lineas: cuantas letras, su color y las letras
+D 0x6043 0x6045 espera_del_menu Quinientas vueltas hasta los creditos
+D 0x60CA 0x60D0 variables_de_la_demostracion Que fase es, por donde va el guion y lo que lleva
+D 0x60D0 0x60DC fases_de_la_demostracion Cuatro: la fase y su guion
+D 0x60FE 0x6128 sonidos Catorce: la voz y la partitura
+D 0x6128 0x6129 sonido_pedido 255, ninguno
+D 0x6129 0x6429 colores_del_marco 768, como los del Spectrum
+D 0x64AB 0x6500 resto_64AB Lo que hubiera en la memoria al grabar la cinta: aun lleva un cargador de pruebas

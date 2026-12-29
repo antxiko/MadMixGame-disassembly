@@ -1,0 +1,14 @@
+# Mad Mix Game, cargador: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0xDDA0 carga_los_dos_bloques Busca la RAM, ensenia la portada y salta al juego. No mira si se han leido bien
+L 0xDDCC lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX
+L 0xDDE2 espera_el_tono Hasta oirlo
+L 0xDE05 busca_el_sincronismo El pulso corto
+L 0xDE4E dos_flancos Mide un pulso entero
+L 0xDE52 un_flanco Mide medio pulso y cambia el borde
+L 0xDE75 fin_de_lectura Apaga el motor y repone el borde
+L 0xDE93 ranura_de_la_pagina_0 La que encontro ranuras.asm
+L 0xDE98 ranura_de_la_pagina_1 La que encontro ranuras.asm
+L 0xDE9D ranura_de_la_pagina_2 La que encontro ranuras.asm
+L 0xDEB2 cambia_esa_ranura Con su subranura
+D 0xDE84 0xDE93 suelto_DE84 Las otras tres entradas de lo que sigue, para las ranuras de antes
+D 0xDECA 0xDECB suelto_DECA Un cero

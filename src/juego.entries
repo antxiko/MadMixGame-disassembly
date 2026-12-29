@@ -1,0 +1,53 @@
+0x8400  # jp del cargador
+0x8406  # tabla de saltos del principio
+0x8409  # tabla de saltos del principio
+0x840C  # tabla de saltos del principio
+0x840F  # tabla de saltos del principio
+0x8412  # tabla de saltos del principio
+0x8415  # tabla de saltos del principio
+0x8418  # tabla de saltos del principio
+0x841B  # tabla de saltos del principio
+0x841E  # tabla de saltos del principio
+0x8421  # tabla de saltos del principio
+0x8440  # la llama 0x2DF2, en bajo
+0x85C1  # jp (iy)
+0x8600  # jp (iy)
+0x8624  # jp (iy)
+0x8663  # jp (iy)
+0x877E  # codigo al que no llega nadie
+0x882A  # interrupcion
+0x888A  # la llama 0x5B44, en bajo
+0x8931  # la llama 0x5CAB, en bajo
+0x8942  # la llama 0x5CBF, en bajo
+0x89A0  # la llama 0x30CA, en bajo
+0x89AD  # la llama 0x2DD7, en bajo
+0x8B4D  # jp (ix) o jp (iy)
+0x8B5C  # jp (ix) o jp (iy)
+0x8B85  # jp (ix) o jp (iy)
+0x8C34  # la llama 0x607E, en bajo
+0x8CB6  # la llama 0x2CCF, en bajo
+0x8CDA  # la llama 0x5444, en bajo
+0x8CEE  # la llama 0x5543, en bajo
+0x8D1B  # la llama 0x2EB2, en bajo
+0x8D70  # la llama 0x2EEC, en bajo
+0x8E3C  # la llama 0x2CAD, en bajo
+0x8E5A  # la llama 0x5C8E, en bajo
+0x9106  # la llama 0x60BB, en bajo
+0xC4A0  # la llama 0x60F7, en bajo
+0xC4EB  # la llama 0x60FA, en bajo
+0xC6E5  # orden de la musica
+0xC6EE  # orden de la musica
+0xC703  # orden de la musica
+0xC70E  # orden de la musica
+0xC733  # orden de la musica
+0xC74D  # orden de la musica
+0xC761  # orden de la musica
+0xC765  # orden de la musica
+0xC774  # orden de la musica
+0xC797  # orden de la musica
+0xC7AB  # orden de la musica
+0xC7F4  # orden de la musica
+0xC84B  # orden de la musica
+0xC867  # orden de la musica
+0xC878  # orden de la musica
+0xCF8B  # la llama 0x2D57, en bajo

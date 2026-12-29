@@ -1,0 +1,188 @@
+# Mad Mix Game, juego: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0x8400 arranque La pila, y salta al principio de verdad
+L 0x8406 a_pinta_una_figura Tabla de saltos: el otro bloque llama aqui
+L 0x8409 a_olvida_las_figuras Tabla de saltos; por esta no llama nadie
+L 0x840C a_espera_un_cuadro Tabla de saltos
+L 0x840F a_pon_la_interrupcion Tabla de saltos
+L 0x8412 a_lee_el_mando Tabla de saltos
+L 0x8415 a_suma_puntos Tabla de saltos
+L 0x8418 a_corre_la_ventana Tabla de saltos
+L 0x841B a_monta_la_ventana Tabla de saltos
+L 0x841E a_pinta_una_loseta Tabla de saltos
+L 0x8421 a_loseta_del_mapa Tabla de saltos
+L 0x8440 pinta_una_figura 24 por 24 puntos, con mascara, en cualquier punto; guarda lo que tapa
+L 0x8455 fuera_de_la_ventana No la pinta
+L 0x8502 recorta_por_abajo Las lineas que quepan
+L 0x8584 linea_siguiente_hacia_la_izquierda Saca de la pila la mascara y el dibujo
+L 0x85A2 pon_tres_bytes_al_reves De derecha a izquierda
+L 0x85C1 corre_a_la_derecha Los puntos que hagan falta, y tres bytes
+L 0x8600 otra_linea_a_la_derecha La siguiente
+L 0x8624 corre_a_la_izquierda Los puntos que hagan falta, y tres bytes
+L 0x8663 otra_linea_a_la_izquierda La siguiente
+L 0x8687 guarda_lo_que_tapa Tres casillas de ancho
+L 0x86BB repon_lo_tapado Las figuras, de la ultima a la primera
+L 0x86FA gira_el_dibujo_de_lado Dentro de la propia memoria: queda girado hasta que haga falta al reves
+L 0x873A gira_el_dibujo_de_arriba_abajo Dentro de la propia memoria
+L 0x8774 fin_de_la_figura Repone los registros
+L 0x877E suelto_repinta_las_figuras Todas de una vez, con la pila; nadie la llama
+L 0x881B pon_la_interrupcion Un jp a la nuestra en 0x0038
+L 0x882A interrupcion Guarda los registros, la ventana, el sonido y el registro 1
+L 0x8860 en_cada_cuadro Si hay una escena nueva, la ensenia y borra las figuras
+L 0x8889 suelto_color_del_borde Aqui estaba el que cambiaba el color del borde; ahora solo vuelve
+L 0x888A color_del_borde Registro 7
+L 0x8891 ensenia_la_ventana Primero el color, si ha cambiado, y luego los puntos
+L 0x88BC gasta_el_mismo_tiempo Copia la memoria sobre si misma para ir siempre igual de deprisa
+L 0x88CB manda_la_ventana 24 columnas por 18 filas
+L 0x8931 llena_la_vram BC veces A
+L 0x8942 a_la_vram BC bytes de DE en HL
+L 0x8954 apunta_para_escribir HL, la direccion de la VRAM
+L 0x8961 color_de_la_fase A, el del MSX
+L 0x8988 linea_del_bufer HL = 0xDC00 mas 32 por B mas C entre 8
+L 0x899B olvida_las_figuras Empieza una escena nueva
+L 0x89A0 espera_un_cuadro Avisa de que la escena esta lista y espera a que se vea
+L 0x89AD corre_la_ventana Cuatro puntos hacia donde ande Mad Mix
+L 0x89EE corre_hacia_abajo Cuatro lineas
+L 0x8A0A copia_la_ventana Linea a linea, 140
+L 0x8A5A pinta_la_fila_que_entra Por arriba o por abajo
+L 0x8A90 corre_hacia_la_derecha Medio byte cada vez
+L 0x8AD9 corre_hacia_la_izquierda Medio byte cada vez
+L 0x8B21 pinta_la_columna_que_entra Por la derecha o por la izquierda
+L 0x8B4D otra_loseta_de_la_columna Hasta nueve
+L 0x8B5C media_loseta_a_la_derecha El medio byte tal cual
+L 0x8B85 media_loseta_a_la_izquierda El medio byte, cruzado
+L 0x8BC9 dibujo_de_la_loseta_del_mapa HL, el dibujo de la que toca
+L 0x8C34 monta_la_ventana Entera, y el marcador
+L 0x8CA3 dibujo_al_reves A la VRAM, cambiando blanco por negro
+L 0x8CB6 loseta_del_mapa HL, la que hay en B, C
+L 0x8CDA clase_de_la_loseta Las quince que hacen algo
+L 0x8CEE apunta_una_loseta Para pintarla luego: ha cambiado
+L 0x8CFF pinta_las_apuntadas Las que han cambiado en esta vuelta
+L 0x8D1B pinta_una_loseta En el bufer, sin esperar a que vuelva a entrar
+L 0x8D70 suma_puntos DE cientos, y los escribe; desde un millon pone BESTIA
+L 0x8DAC a_cifras Cuatro, por restas
+L 0x8DD7 pon_una_cifra En el texto
+L 0x8DFE escribe_en_el_marcador Hasta un 255
+L 0x8E3C lee_el_mando E, las cinco teclas y la pausa
+L 0x8E52 lee_el_teclado Las cinco, y la pausa
+L 0x8E5A una_del_mando De cinco
+L 0x8E7D mira_una_tecla Z si esta pulsada
+L 0x8E94 lee_la_palanca E, igual que el teclado
+L 0x8F24 empieza_el_programa La portada, con la musica
+L 0x8F54 partida_nueva Menu, tres vidas y la fase 1
+L 0x8F71 empieza_una_fase El cartel, y si hay vida de regalo
+L 0x8FD4 vida_nueva Todos a su sitio, y READY?
+L 0x900F se_enciende_la_fase Ocho colores, de oscuro al suyo
+L 0x9078 vuelta_de_la_partida Una vuelta, y mira si ha muerto o ha acabado
+L 0x90B7 mira_si_ha_acabado Todas las bolas; tras la quince, la uno
+L 0x90E4 mira_la_pausa H, y otra tecla para seguir
+L 0x9106 parpadea_la_puerta De la casa de los fantasmas
+L 0x9116 se_apaga_la_fase Ocho colores, hasta el negro
+L 0xC4A0 toca_en_una_voz_libre La que se pida, o la primera que este callada
+L 0xC4CC prepara_la_voz Borra la ficha de la voz A y le apunta la partitura DE
+L 0xC4EB toca_la_musica Las tres voces, la envolvente del ruido y al PSG
+L 0xC4F9 una_voz Descuenta su nota y, si se acaba, lee la siguiente
+L 0xC518 lee_la_partitura Una nota, o una orden si el byte pasa de 0x7F
+L 0xC527 es_una_nota Saca su periodo de la tabla, con el transporte de la voz
+L 0xC53A empieza_la_nota Enciende el canal y arranca las envolventes
+L 0xC552 deja_la_partitura Guarda por donde va y pone la duracion
+L 0xC564 sigue_la_nota Un cuadro menos de esta nota
+L 0xC579 paso_de_volumen Una de las dos partes de la envolvente de volumen
+L 0xC5BA paso_de_tono Una de las tres partes de la envolvente de tono
+L 0xC61D saca_la_voz Volumen y periodo de esta voz, a la copia de los registros
+L 0xC64F envolvente_del_ruido Mueve el periodo del ruido
+L 0xC699 arranca_el_volumen Carga las dos partes de la envolvente de volumen
+L 0xC6B1 arranca_el_tono Carga las tres partes de la envolvente de tono
+L 0xC6C9 arranca_el_ruido Carga las dos partes de la envolvente del ruido
+L 0xC6E5 orden_volumen El byte que sigue es el volumen
+L 0xC6EE orden_duracion El byte que sigue es la duracion, por el tempo
+L 0xC703 orden_mezcla Tono, ruido o los dos
+L 0xC70E orden_fin Calla la voz
+L 0xC733 orden_tempo Saca el tempo de una division
+L 0xC74D orden_ruido Fija el periodo del ruido
+L 0xC761 orden_silencio Espera sin tocar
+L 0xC765 orden_desde_el_principio Vuelve al comienzo de la partitura
+L 0xC774 orden_ligadura Suma varias duraciones
+L 0xC797 orden_dan_vueltas Marca que envolventes se repiten
+L 0xC7AB orden_instrumento Copia 15 bytes de la tabla de instrumentos
+L 0xC7F4 orden_instrumento_de_ruido Copia 6 bytes de la tabla del ruido
+L 0xC82E mezcla_del_canal Pone los bits de esta voz en el registro 7
+L 0xC84B orden_frase Salta a una frase y guarda por donde iba
+L 0xC867 orden_fin_de_frase Vuelve a donde estaba
+L 0xC878 orden_transporte Sube o baja las notas de esta voz
+L 0xC882 transporte_de_la_voz HL, donde se guarda
+L 0xC88D multiplica HL = A por DE
+L 0xC8A2 divide BC entre DE
+L 0xC8BC elemento_de_la_tabla HL, la palabra A de la tabla HL
+L 0xC8C9 manda_al_psg Los once primeros registros, de la copia al PSG
+L 0xCF8B calla_las_tres_voces Las tres, a una partitura vacia
+L 0xDD8A lee_un_puerto_de_la_palanca El registro 14 del PSG
+C 0x84E7 el paso por dos
+C 0x84E9 por seis bytes cada linea
+C 0x8531 seis bytes por linea: los de mascara y los de dibujo
+C 0x856C uno menos, al ir girada
+C 0x8746 dos bytes por linea y por columna
+C 0x8749 para llegar a la ultima linea
+C 0x8754 una linea entera
+C 0x8761 para cambiar una linea por otra
+C 0x882F no era la del reloj: vuelve sin hacer nada
+C 0x8889 quien llama cree que cambia el borde, pero no hace nada
+C 0x8C03 la linea dentro de la loseta, por dos
+C 0x8C04 por cuatro
+C 0x8C05 y se guarda
+C 0x8C09 cuatro lineas por paso
+C 0x8C0A dos bytes por linea, y uno mas si es la mitad derecha
+C 0x8C0C dentro del dibujo
+C 0x8C0D y la parte baja de la direccion
+C 0x8D2D la fila, por dos
+C 0x8D31 la columna, por dos
+C 0x8F86 dos bytes por numero
+C 0x9099 este uno es el que ESC y STOP cambian por un cero
+C 0xC5D5 si el escalon es positivo, lo suma tal cual
+C 0xC837 ya esta en el bit de esta voz
+C 0xC850 dos bytes por voz
+C 0xC86B dos bytes por voz
+C 0xC8BD dos bytes por elemento
+C 0x8C01 que cuarto de la loseta: la linea
+D 0x8424 0x8427 suelto_8424 Tres bytes que nadie usa
+D 0x8427 0x8440 variables_de_las_figuras Donde se pinta, que dibujo y cuantas van
+D 0x86B9 0x86BB ficha_de_la_ultima_figura Para reponer lo que tapa
+D 0x8779 0x877E suelto_8779 5 bytes que nadie usa
+D 0x87FB 0x881B mascaras_de_recorte Por que columna se ve la figura
+D 0x8888 0x8889 color_que_se_ve El del laberinto, ya mandado
+D 0x8973 0x8988 colores_del_spectrum El color del MSX para cada uno
+D 0x8D5F 0x8D70 losetas_apuntadas Las que han cambiado en esta vuelta
+D 0x8DE3 0x8DFE marcador_de_puntos Mil, cien y diez; las cifras, BESTIA y DEMO
+D 0x8E88 0x8E94 teclas_elegidas Fila y bit de las seis: espacio, Q, A, O, P y H
+D 0x8EC4 0x8EC7 teclas_pulsadas Y si nadie se mueve
+D 0x8EC7 0x8F22 clases_de_las_losetas Una por loseta: 0 no se pasa; con el resto, algo ocurre
+D 0x8F22 0x8F24 relleno_8F22 Relleno entre rutinas
+D 0x9100 0x9106 resto_9100 Un trozo de programa que nadie ejecuta
+D 0x9135 0x9149 colores_del_encendido De negro al de la fase, y por donde va
+D 0x9149 0x9173 cartel_de_la_fase FASE, y los numeros del 0 al 15
+D 0x9173 0x91C3 carteles EN LA PROXIMA... EXTRA, EXTRA, READY? y ESTAS FRITO
+D 0x91C3 0x92C3 tabla_de_figuras Sesenta y cuatro: donde esta, como esta girada y su alto
+D 0x92C3 0x92E3 dibujo_de_una_vida 16 por 16 puntos
+D 0x92E3 0x9347 figuras_pintadas Diez, de diez bytes, para reponer lo que tapan
+D 0x9347 0x935B relleno_9347 Relleno entre rutinas
+D 0x935B 0x953B letras De la 32 a la 91
+D 0x953B 0xB93B figuras Sesenta y cuatro, de 24 por 24 puntos: en cada linea, tres bytes de mascara y tres de dibujo
+D 0xB93B 0xB940 suelto_B93B 5 bytes que nadie usa
+D 0xB940 0xC4A0 losetas De 16 por 16 puntos, noventa y una
+D 0xC8DE 0xC99E periodos El periodo del PSG para cada nota, 96
+D 0xC99E 0xC9BC ordenes_de_la_musica La rutina de cada orden, de 0x80 a 0x8E
+D 0xC9BC 0xCA61 estado_de_la_musica La voz en curso, el tempo, la copia de los registros del PSG y las tres fichas de 46 bytes
+D 0xCA61 0xCA6A vueltas_de_la_musica Por donde seguir tras cada frase, y el transporte de cada voz
+D 0xCA6A 0xCB5A instrumentos Los de la musica: dieciseis, de quince bytes
+D 0xCB5A 0xCB72 instrumentos_de_ruido Los del ruido: cuatro, de seis bytes
+D 0xCB72 0xCB9C frases_de_la_musica Donde empieza cada una
+D 0xCB9C 0xCDCB notas_de_las_frases Las frases
+D 0xCDCB 0xCDFF musica_voz_1 La partitura, primera voz
+D 0xCDFF 0xCE0C musica_voz_2 La partitura, segunda voz
+D 0xCE0C 0xCE5A musica_voz_3 La partitura, tercera voz
+D 0xCE5A 0xCF8B partituras_de_los_sonidos Los efectos, y la entrada de cada fase
+D 0xCFA4 0xD244 mapa_de_la_fase_13 21 filas de 32 losetas
+D 0xD244 0xD524 mapa_de_la_fase_14 23 filas de 32 losetas
+D 0xD524 0xD6B6 guiones_de_la_demostracion Cuatro: cuantas vueltas y que teclas
+D 0xD6B6 0xDD82 marco Los puntos de toda la pantalla: que byte y cuantas veces
+D 0xDD82 0xDD8A suelto_DD82 8 bytes que nadie usa
+D 0xDD93 0xDDA0 resto_DD93 Lo que hubiera en la memoria al grabar la cinta

@@ -1,0 +1,98 @@
+# Generado por tools/anota.py a partir de src/cargador.mano. No se edita.
+L 0xDDA0 carga_los_dos_bloques Busca la RAM, ensenia la portada y salta al juego. No mira si se han leido bien
+L 0xDDCC lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX
+L 0xDDE2 espera_el_tono Hasta oirlo
+L 0xDE05 busca_el_sincronismo El pulso corto
+L 0xDE4E dos_flancos Mide un pulso entero
+L 0xDE52 un_flanco Mide medio pulso y cambia el borde
+L 0xDE75 fin_de_lectura Apaga el motor y repone el borde
+L 0xDE93 ranura_de_la_pagina_0 La que encontro ranuras.asm
+L 0xDE98 ranura_de_la_pagina_1 La que encontro ranuras.asm
+L 0xDE9D ranura_de_la_pagina_2 La que encontro ranuras.asm
+L 0xDEB2 cambia_esa_ranura Con su subranura
+D 0xDE84 0xDE93 suelto_DE84 Las otras tres entradas de lo que sigue, para las ranuras de antes
+D 0xDECA 0xDECB suelto_DECA Un cero
+C 0xdda3 la que encontro ranuras
+C 0xdda6 la que encontro ranuras
+C 0xdda9 la que encontro ranuras
+C 0xddb5 acarreo: carga_los_dos_bloques dice que no
+C 0xddb6 la LD-BYTES del Spectrum, con los puertos del MSX
+C 0xddc5 acarreo: carga_los_dos_bloques dice que no
+C 0xddc6 la LD-BYTES del Spectrum, con los puertos del MSX
+C 0xddcc la rutina: apaga el motor y repone el borde
+C 0xddcf guarda HL: se saca mas adelante, en otra parte
+C 0xddd0 guarda A y banderas: hace falta para otra cosa (elige el registro del PSG)
+C 0xddd7 elige el registro del PSG
+C 0xddd9 A y banderas otra vez, como en 0xDDD0
+C 0xdddb guarda A en el otro juego
+C 0xdddd sin interrupciones mientras: mide medio pulso y cambia el borde
+C 0xdde2 mide medio pulso y cambia el borde
+C 0xdde5 no: hasta oirlo
+C 0xddea repite desde 0xDDEA, B vueltas
+C 0xdded queda algo en HL?
+C 0xddee cero si los dos bytes de HL lo son
+C 0xddef no: atras, a 0xDDEA
+C 0xddf1 mide un pulso entero
+C 0xddf4 no: hasta oirlo
+C 0xddf8 mide un pulso entero
+C 0xddfb no: hasta oirlo
+C 0xde00 no: hasta oirlo
+C 0xde03 no: atras, a 0xDDF6: mide un pulso entero
+C 0xde07 mide medio pulso y cambia el borde
+C 0xde0a no: hasta oirlo
+C 0xde0f no: el pulso corto
+C 0xde11 mide medio pulso y cambia el borde
+C 0xde14 sale de busca_el_sincronismo si un_flanco vuelve con NC
+C 0xde19 adelante, a 0xDE33: mide un pulso entero
+C 0xde1b guarda A en el otro juego
+C 0xde1c no: adelante, a 0xDE23
+C 0xde21 adelante, a 0xDE2D
+C 0xde26 sale de busca_el_sincronismo si no es cero
+C 0xde2a DE al byte siguiente, para la proxima
+C 0xde2b adelante, a 0xDE2F: mide un pulso entero
+C 0xde2d IX al byte siguiente
+C 0xde30 recupera el A guardado: mide un pulso entero
+C 0xde35 mide un pulso entero
+C 0xde38 sale de busca_el_sincronismo si dos_flancos vuelve con NC
+C 0xde40 no: atras, a 0xDE35: mide un pulso entero
+C 0xde46 DE es cero?
+C 0xde47 cero si los dos bytes de DE lo son
+C 0xde48 no: atras, a 0xDE1B
+C 0xde4d sale con las banderas de esa comparacion de busca_el_sincronismo
+C 0xde4e mide medio pulso y cambia el borde
+C 0xde51 sale de dos_flancos si un_flanco vuelve con NC
+C 0xde55 no: atras, a 0xDE54
+C 0xde57 mira si A es cero
+C 0xde5a sale de un_flanco si es cero
+C 0xde63 si: atras, a 0xDE58
+C 0xde6d al VDP
+C 0xde71 al VDP
+C 0xde73 acarreo: un_flanco dice que no
+C 0xde74 sale con acarreo de un_flanco
+C 0xde7d al VDP
+C 0xde81 al VDP
+C 0xde83 fin de fin_de_lectura
+C 0xde96 adelante, a 0xDEA2
+C 0xde9b adelante, a 0xDEA8
+C 0xdea0 adelante, a 0xDEAE
+C 0xdea6 con su subranura
+C 0xdeac con su subranura
+C 0xdeb2 sin interrupciones: va a usar la pila o el VDP
+C 0xdeb3 lee el byte que toca
+C 0xdec0 lee el byte que toca
+C 0xdec3 las ranuras de las cuatro paginas
+C 0xdec7 las ranuras de las cuatro paginas
+C 0xdec9 fin de cambia_esa_ranura
+L 0xddea espera_el_tono_1
+L 0xddf6 espera_el_tono_2
+L 0xde1b busca_el_sincronismo_1
+L 0xde23 busca_el_sincronismo_2
+L 0xde2d busca_el_sincronismo_3
+L 0xde2f busca_el_sincronismo_4
+L 0xde33 busca_el_sincronismo_5
+L 0xde35 busca_el_sincronismo_6
+L 0xde54 un_flanco_1
+L 0xde58 un_flanco_2
+L 0xdea2 ranura_de_la_pagina_2_1
+L 0xdea8 ranura_de_la_pagina_2_2
+L 0xdeae ranura_de_la_pagina_2_3
